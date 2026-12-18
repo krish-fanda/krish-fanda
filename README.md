@@ -1,6 +1,9 @@
 ## Hi there, I am Krish Fanda 👋
 I am a 2025 entry (2nd year) B. Tech Mathematics and Computing student at IIT Delhi. I am interested in mathematics and programming.
 
+# Technical Skills
+**Languages**: Python, C++, JavaScript, HTML, CSS
+**Tools and Frameworks**: numpy, pandas, matplotlib, seaborn, React
 <!--
 **krish-fanda/krish-fanda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
